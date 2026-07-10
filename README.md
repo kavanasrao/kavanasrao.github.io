@@ -52,18 +52,9 @@ Backend system built with Flask & SQLite featuring REST APIs, validation logic, 
 ## 📜 Certifications
 
 - ✅ Data Science (Udemy)
-- ✅ AI/ML with Deep Learning (Udemy)
+- ✅ AI/ML with Deep Learning (Udemy).
 
-
-## 🌐 Let’s Connect
-
-- 📧 **Email:** kavanasuresh2016@gmail.com
-- 💼 **LinkedIn:** [Kavana S](https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile)
-- 🧑‍💻 **GitHub:** [kavanasrao](https://github.com/kavanasrao)
-- ✍️ **Medium:** [@KS-kaval](#) <!-https://medium.com/@ks-kaval->
-- ✍️ **Notion:** [@kaval](#) <!-https://crystalline-output-3bf.notion.site/Kaval-s-Reflections-20d2f9b0f87f80d3bdcedf2d584e1ee8?pvs=143->
----
-
+  
 > “Where logic ends, wonder begins.”  
 > <sub>— Kavana S</sub>
 
