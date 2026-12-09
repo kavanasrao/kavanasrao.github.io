@@ -1,84 +1,59 @@
-<!--
-  Profile README for @kavanasrao
-  Positioning: Physics-first, with computational and software skills as supporting tools.
--->
+# 👋 Welcome to My GitHub Profile
 
-<div align="center">
+## I’m Kavana S  
+Backend Developer with experience building reliable, production-ready applications using Python and Java.
 
-# Kavana S.
-### PHYSICS · SOLID-STATE MATERIALS · SCIENTIFIC COMPUTING
 
-**M.Sc. Physics | Solid-State Physics specialisation**
+## 💼 About Me
+- 🎓 M.Sc. in Physics – University of Mysore
+- 💻 Software Developer (AI & Backend) at G2i
+- 🏢 Former System Engineer at Infosys
+- 🧠 Strong in REST APIs, backend logic, validation, and debugging
 
-Exploring the physics of materials, semiconductors, optical systems and the computational tools used to study them.
+I focus on writing clean, structured code and building systems that are stable, scalable, and maintainable.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-123B5D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kavana-s-physics.hatchable.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavana-s-0759b3175/)
-[![Medium](https://img.shields.io/badge/Medium-Writing-000000?style=for-the-badge&logo=medium&logoColor=white)](https://ks-kaval.medium.com/)
+## 🚀 What I Do
+- 🛠️ Develop backend applications using Python (Django, Flask) and Java (Spring Boot)
+- 🔗 Build and integrate REST APIs
+- 🗄️ Work with SQL databases (MySQL)
+- 📊 Perform data analysis and model evaluation using Pandas & TensorFlow
+- 🧪 Debug, validate, and optimize backend logic in production systems
+- 🤖 Contribute to AI model evaluation and RLHF-based improvements
 
-</div>
+## 🧰 Tech Stack
+- **Languages**: Python, Java
+- **Frameworks**: Django, Flask, Spring Boot
+- **Databases**: MySQL
+- **Libraries**: NumPy, Pandas, TensorFlow, Scikit-learn, Matplotlib
+- **Tools**: Git, GitHub, Postman, VS Code, Eclipse, Jupyter
+- **Cloud**: AWS (Basic Concepts)
+- **Web**: HTML, CSS
 
----
+## 🔬 Featured Projects
 
-## 01 · About
+Chat Intelligence API – AI-driven conversational backend API built with Python.
+Designed to process user queries, manage intelligent response generation, and provide scalable REST-based integration for chat applications.
 
-I hold an **M.Sc. in Physics with a specialisation in Solid-State Physics** from the University of Mysore. My academic foundation is in condensed matter, quantum mechanics, solid-state materials and optical physics.
+🔗 https://github.com/kavanasrao/Chat_Intelligence_API
 
-My academic laboratory exposure includes **X-ray Diffraction (XRD), Scanning Electron Microscopy (SEM), spectroscopy and optical microscopy**.
+FitFlex – Fitness Booking Application
+Backend system built with Flask & SQLite featuring REST APIs, validation logic, structured error handling, logging, and timezone-aware scheduling.
 
-Alongside physics, I bring professional experience in software engineering, technical troubleshooting and Python-based data analysis. I use computational tools as a way to explore, process and communicate technical problems — with physics and materials science as my central interests.
+🔗 https://github.com/kavanasrao/FitFlex.git
 
-## 02 · Areas of Interest
 
-| Physics & Materials | Experimental & Computational |
-|:--|:--|
-| Solid-State and Condensed Matter Physics | X-ray Diffraction (XRD) |
-| Semiconductor Physics | Materials Characterization |
-| Optical Physics and Photonics | Scientific Data Analysis |
-| Quantum Mechanics | Python-based Simulation |
-| Structure–Property Relationships | Numerical and Computational Methods |
+## 🌱 Currently Focused On
 
-## 03 · Selected Scientific Project
+- Advanced backend architecture
+- Scalable API design
+- AI-integrated backend systems
 
-### Planck's Radiation Simulation & Data Analysis
+## 📜 Certifications
 
-A computational study of black-body radiation using **Planck's radiation law**. The project calculates radiation intensity over wavelength and temperature ranges, stores calculated data, and explores the resulting dataset through regression and visualisation.
+- ✅ Data Science (Udemy)
+- ✅ AI/ML with Deep Learning (Udemy).
 
-**Concepts:** Black-body radiation · Planck's law · Wavelength dependence · Temperature dependence
+  
+> “Where logic ends, wonder begins.”  
+> <sub>— Kavana S</sub>
 
-**Tools:** Python · NumPy · Pandas · Matplotlib · MySQL · scikit-learn
-
-[View project repository →](https://github.com/kavanasrao/planck-law-data-regression)
-
-## 04 · Technical Work
-
-My software background supports my analytical approach to technical problems.
-
-- **Programming & analysis:** Python, NumPy, Pandas, SQL
-- **Scientific visualisation:** Matplotlib
-- **Software engineering:** REST APIs, debugging, validation and technical documentation
-- **Tools:** Linux, Git, GitHub
-
-Other application projects are available in my repositories, including backend APIs and web applications.
-
-## 05 · Education & Experience
-
-- **M.Sc. Physics — Solid-State Physics specialisation**, University of Mysore
-- **System Engineer**, Infosys Ltd. — Bengaluru, India (February 2022 – July 2023)
-- **Former Student Member**, American Physical Society (APS)
-
-## 06 · Beyond the Lab
-
-I enjoy reading and writing about scientific ideas, the connections between physics and everyday phenomena, and the questions that emerge at the boundaries of science and philosophy.
-
-[Read my writing on Medium →](https://ks-kaval.medium.com/)
-
----
-
-<div align="center">
-
-**Physics-led curiosity. Computational thinking. Evidence-driven problem solving.**
-
-[Portfolio](https://kavana-s-physics.hatchable.site) · [LinkedIn](https://www.linkedin.com/in/kavana-s-0759b3175/) · [Medium](https://ks-kaval.medium.com/)
-
-</div>
