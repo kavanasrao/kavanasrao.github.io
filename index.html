@@ -30,6 +30,24 @@
     .contact{background:#263b31;color:#f5f3ed;border-radius:28px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:28px}.contact h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0 10px}.contact p{color:rgba(245,243,237,.72);margin:0}.contact .btn{background:#f5f3ed;color:#263b31;white-space:nowrap}
     .portfolio-cta{margin-top:22px;background:var(--green-soft);border:1px solid #dce5dc;border-radius:var(--radius);padding:26px 30px;display:flex;justify-content:space-between;align-items:center;gap:22px}.portfolio-cta h3{margin:0 0 6px;font-size:1.25rem}.portfolio-cta p{margin:0;color:var(--muted)}.portfolio-cta .btn{background:var(--green);color:white;white-space:nowrap}
     footer{padding:34px 0 44px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:.84rem}.footer-links{display:flex;gap:18px}.footer-links a:hover{color:var(--green)}
+    /* Interactive details */
+    .hero-art{isolation:isolate;cursor:crosshair;transition:filter .35s ease}
+    .hero-art:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(217,196,165,.16),transparent 34%);pointer-events:none;z-index:0}
+    .orbit{animation:orbit-drift 18s ease-in-out infinite alternate;will-change:transform}
+    .orbit.two{animation-duration:23s;animation-direction:alternate-reverse}
+    .orbit.three{animation-duration:28s}
+    .nucleus{animation:pulse 4s ease-in-out infinite}
+    @keyframes orbit-drift{from{translate:-5px -4px}to{translate:7px 6px}}
+    @keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 0 35px rgba(217,196,165,.28)}50%{transform:scale(1.08);box-shadow:0 0 65px rgba(217,196,165,.55)}}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.is-visible{opacity:1;transform:translateY(0)}
+    .filter-row{display:flex;flex-wrap:wrap;gap:9px;margin:-10px 0 22px}
+    .filter-btn{border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:8px 15px;border-radius:999px;font:600 .84rem "DM Sans",sans-serif;cursor:pointer;transition:all .2s}
+    .filter-btn:hover,.filter-btn[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:white}
+    .project{transition:transform .25s ease,box-shadow .25s ease,opacity .25s ease}
+    .project.is-hidden{display:none}
+    .navlinks a[aria-current="location"]{color:var(--green);font-weight:700}
+    @media(prefers-reduced-motion:reduce){.orbit,.nucleus{animation:none}.reveal{opacity:1;transform:none;transition:none}}
     @media(max-width:780px){.nav{align-items:flex-start;padding:17px 0;flex-direction:column;gap:10px}.navlinks{width:100%;overflow-x:auto;gap:18px;padding-bottom:3px;white-space:nowrap}.hero{grid-template-columns:1fr;padding:76px 0 60px;gap:34px}.hero-art{min-height:260px}.about-grid,.project-grid,.skills-wrap{grid-template-columns:1fr}.section{padding:58px 0}.section-head{align-items:flex-start;flex-direction:column}.contact,.portfolio-cta{align-items:flex-start;flex-direction:column;padding:30px}footer{flex-direction:column}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
   </style>
@@ -71,11 +89,16 @@
 
     <section class="section" id="projects"><div class="shell">
       <div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Projects & scientific computing</h2></div><p class="section-intro">A selection of projects where I explore scientific concepts or build practical software systems.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter projects">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button class="filter-btn" type="button" data-filter="science" aria-pressed="false">Physics & science</button>
+        <button class="filter-btn" type="button" data-filter="software" aria-pressed="false">Software</button>
+      </div>
       <div class="project-grid">
-        <article class="project"><div class="project-top"><span>SCIENTIFIC SOFTWARE</span><i class="ri-flask-line"></i></div><h3>PHYSICA_X</h3><p>A scientific workbench for forward modelling and analysis of experimental measurements. Its current scope includes crystal geometry, powder reflections and local peak fitting.</p><a href="https://github.com/kavanasrao/PHYSICA_X" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
-        <article class="project"><div class="project-top"><span>COMPUTATIONAL PHYSICS</span><i class="ri-function-line"></i></div><h3>Planck’s Radiation Simulation</h3><p>Simulates black-body radiation using Planck’s law, stores calculated data in MySQL and applies regression-based analysis and visualisation to explore the results.</p><a href="https://github.com/kavanasrao/planck-law-data-regression" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
-        <article class="project"><div class="project-top"><span>BACKEND ENGINEERING</span><i class="ri-terminal-box-line"></i></div><h3>Chat Intelligence API</h3><p>A Python-based conversational backend project focused on API workflows, request handling, validation and structured responses.</p><a href="https://github.com/kavanasrao/Chat_Intelligence_API" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
-        <article class="project"><div class="project-top"><span>SOFTWARE APPLICATION</span><i class="ri-calendar-check-line"></i></div><h3>FitFlex</h3><p>A fitness booking application backend built with Flask and SQLite, including REST APIs, validation, error handling, logging and timezone-aware scheduling.</p><a href="https://github.com/kavanasrao/FitFlex" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
+        <article class="project" data-category="science"><div class="project-top"><span>SCIENTIFIC SOFTWARE</span><i class="ri-flask-line"></i></div><h3>PHYSICA_X</h3><p>A scientific workbench for forward modelling and analysis of experimental measurements. Its current scope includes crystal geometry, powder reflections and local peak fitting.</p><a href="https://github.com/kavanasrao/PHYSICA_X" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
+        <article class="project" data-category="science"><div class="project-top"><span>COMPUTATIONAL PHYSICS</span><i class="ri-function-line"></i></div><h3>Planck’s Radiation Simulation</h3><p>Simulates black-body radiation using Planck’s law, stores calculated data in MySQL and applies regression-based analysis and visualisation to explore the results.</p><a href="https://github.com/kavanasrao/planck-law-data-regression" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
+        <article class="project" data-category="software"><div class="project-top"><span>BACKEND ENGINEERING</span><i class="ri-terminal-box-line"></i></div><h3>Chat Intelligence API</h3><p>A Python-based conversational backend project focused on API workflows, request handling, validation and structured responses.</p><a href="https://github.com/kavanasrao/Chat_Intelligence_API" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
+        <article class="project" data-category="software"><div class="project-top"><span>SOFTWARE APPLICATION</span><i class="ri-calendar-check-line"></i></div><h3>FitFlex</h3><p>A fitness booking application backend built with Flask and SQLite, including REST APIs, validation, error handling, logging and timezone-aware scheduling.</p><a href="https://github.com/kavanasrao/FitFlex" target="_blank" rel="noopener noreferrer">Explore project <i class="ri-arrow-right-up-line"></i></a></article>
       </div>
     </div></section>
 
@@ -108,5 +131,60 @@
     </div></section>
   </main>
   <footer class="shell"><span>© 2026 Kavana S · Physics, Materials & Engineering</span><div class="footer-links"><a href="https://github.com/kavanasrao" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/kavana-s-0759b3175/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://ks-kaval.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a></div></footer>
+  <script>
+    // Reveal sections as they enter the viewport.
+    const revealTargets = document.querySelectorAll('.section-head,.panel,.project,.skill-group,.contact,.portfolio-cta,.timeline-item');
+    revealTargets.forEach(el => el.classList.add('reveal'));
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold: 0.12});
+      revealTargets.forEach(el => revealObserver.observe(el));
+    } else {
+      revealTargets.forEach(el => el.classList.add('is-visible'));
+    }
+
+    // Filter the project cards without leaving the page.
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project[data-category]');
+    filterButtons.forEach(button => button.addEventListener('click', () => {
+      const filter = button.dataset.filter;
+      filterButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      projectCards.forEach(card => {
+        const show = filter === 'all' || card.dataset.category === filter;
+        card.classList.toggle('is-hidden', !show);
+      });
+    }));
+
+    // A subtle pointer-responsive glow makes the orbital illustration feel alive.
+    const heroArt = document.querySelector('.hero-art');
+    heroArt?.addEventListener('pointermove', event => {
+      const rect = heroArt.getBoundingClientRect();
+      heroArt.style.setProperty('--mx', ((event.clientX - rect.left) / rect.width * 100) + '%');
+      heroArt.style.setProperty('--my', ((event.clientY - rect.top) / rect.height * 100) + '%');
+    });
+
+    // Highlight the navigation item for the section currently in view.
+    const navItems = document.querySelectorAll('.navlinks a[href^="#"]');
+    const sections = [...navItems].map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+    if ('IntersectionObserver' in window) {
+      const navObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            navItems.forEach(link => {
+              if (link.getAttribute('href') === '#' + entry.target.id) link.setAttribute('aria-current', 'location');
+              else link.removeAttribute('aria-current');
+            });
+          }
+        });
+      }, {rootMargin: '-35% 0px -55% 0px'});
+      sections.forEach(section => navObserver.observe(section));
+    }
+  </script>
 </body>
 </html>
